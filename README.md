@@ -1,5 +1,7 @@
 # Derry-Vuln-Lab + pentest report
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Fhionnghaile/vuln-lab/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Fhionnghaile/vuln-lab)
+
 <!-- at-a-glance -->
 > **Six classic web flaws shown broken and fixed, with the professional report to match.**  
 > **Result:** 7 tests — each exploit works on the vulnerable build and is blocked on the fixed build; the CVSS v4.0 report renders to PDF.  
